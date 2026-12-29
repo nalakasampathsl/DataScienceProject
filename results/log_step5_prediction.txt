@@ -1,0 +1,59 @@
+1 {'persistence': 0.877, 'climatology': 4.039, 'anomaly_persistence': 0.626, 'ols': 0.602, 'ridge': 0.601, 'lasso': 0.601, 'knn': 1.062} 100.0 0.00031622776601683794 (20, 'distance')
+3 {'persistence': 2.219, 'climatology': 4.04, 'anomaly_persistence': 1.3, 'ols': 1.235, 'ridge': 1.234, 'lasso': 1.234, 'knn': 1.386} 316.2277660168379 0.0031622776601683794 (20, 'distance')
+6 {'persistence': 3.767, 'climatology': 4.04, 'anomaly_persistence': 1.878, 'ols': 1.733, 'ridge': 1.734, 'lasso': 1.733, 'knn': 1.738} 1000.0 0.01 (40, 'distance')
+12 {'persistence': 5.137, 'climatology': 4.042, 'anomaly_persistence': 2.431, 'ols': 2.183, 'ridge': 2.185, 'lasso': 2.184, 'knn': 2.178} 1000.0 0.0031622776601683794 (80, 'distance')
+24 {'persistence': 2.94, 'climatology': 4.044, 'anomaly_persistence': 2.74, 'ols': 2.646, 'ridge': 2.646, 'lasso': 2.645, 'knn': 2.735} 1000.0 0.001 (80, 'distance')
+48 {'persistence': 3.829, 'climatology': 4.044, 'anomaly_persistence': 3.372, 'ols': 3.255, 'ridge': 3.253, 'lasso': 3.253, 'knn': 3.28} 316.2277660168379 0.0031622776601683794 (320, 'distance')
+72 {'persistence': 4.24, 'climatology': 4.035, 'anomaly_persistence': 3.601, 'ols': 3.475, 'ridge': 3.475, 'lasso': 3.476, 'knn': 3.514} 1000.0 0.0031622776601683794 (320, 'distance')
+method     anomaly_persistence  climatology    knn  ...    ols  persistence  ridge
+horizon_h                                           ...                           
+1                        0.626        4.039  1.062  ...  0.602        0.877  0.601
+3                        1.300        4.040  1.386  ...  1.235        2.219  1.234
+6                        1.878        4.040  1.738  ...  1.733        3.767  1.734
+12                       2.431        4.042  2.178  ...  2.183        5.137  2.185
+24                       2.740        4.044  2.735  ...  2.646        2.940  2.646
+48                       3.372        4.044  3.280  ...  3.255        3.829  3.253
+72                       3.601        4.035  3.514  ...  3.475        4.240  3.475
+
+[7 rows x 7 columns]
+             ols  ridge  lasso    knn
+horizon_h                            
+1           3.80   3.88   3.87 -69.73
+3           4.97   5.09   5.11  -6.58
+6           7.74   7.67   7.72   7.46
+12         10.22  10.12  10.19  10.42
+24          3.41   3.41   3.45   0.17
+48          3.46   3.53   3.52   2.72
+72          3.50   3.50   3.49   2.42
+{
+ "rho_24": 0.7406521460289652,
+ "ci_gain_vs_anomaly_persistence": {
+  "ridge": [
+   0.014374994741658449,
+   0.051707199373014545
+  ],
+  "lasso": [
+   0.014645388643498026,
+   0.051890764997511364
+  ],
+  "knn": [
+   -0.049462593428657615,
+   0.04807619035762299
+  ],
+  "ols": [
+   0.01366241843910532,
+   0.051904975987710454
+  ],
+  "knn_vs_ridge": [
+   -0.07714756858674175,
+   0.010495545714874382
+  ]
+ },
+ "ridge_alpha": 1000.0,
+ "lasso_alpha": 0.001,
+ "knn_k": 80,
+ "knn_weights": "distance",
+ "lasso_nonzero": 19,
+ "n_features": 20,
+ "best_baseline_rmse_h24": 2.739844680407013
+}

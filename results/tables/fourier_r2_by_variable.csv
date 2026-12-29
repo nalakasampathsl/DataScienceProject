@@ -1,0 +1,9 @@
+variable,annual only (k=1),daily only (k=1),"annual+daily (k=1,1)","annual+daily (k=3,3)","k=3,3 + seasonal-diurnal interaction"
+cloud_cover,0.115,0.002,0.117,0.126,0.128
+dew_point_2m,0.662,-0.01,0.662,0.656,0.658
+precipitation,-0.001,-0.002,-0.002,-0.001,-0.001
+relative_humidity_2m,0.195,0.254,0.458,0.461,0.541
+shortwave_radiation,0.193,0.427,0.622,0.676,0.851
+surface_pressure,-0.009,-0.005,-0.009,-0.006,-0.006
+temperature_2m,0.741,0.036,0.792,0.792,0.808
+wind_speed_10m,0.078,0.022,0.102,0.1,0.105

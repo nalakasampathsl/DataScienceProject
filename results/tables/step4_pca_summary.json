@@ -1,0 +1,30 @@
+{
+  "raw_cum_pct_pc1": 32.200629591151106,
+  "raw_cum_pct_pc2": 52.77404957423435,
+  "raw_cum_pct_pc3": 69.47325742501579,
+  "raw_cum_pct_pc4": 80.03358365437718,
+  "anomaly_cum_pct_pc3": 67.5040470714207,
+  "kaiser_components_raw": 3,
+  "kaiser_components_anomaly": 3,
+  "loading_stability_cosine_pc1_to_pc4": [
+    0.990999711993846,
+    0.952210349777027,
+    0.9560061403173176,
+    0.9852301468589664
+  ],
+  "reconstruction_rmse_std_units": {
+    "1": 0.8233990349705713,
+    "2": 0.6872074778368025,
+    "3": 0.5525069626925384,
+    "4": 0.44683541271567867,
+    "5": 0.3244280780721305
+  },
+  "svd_vs_eig_raw": {
+    "max_abs_diff_eigenvalues_vs_svd": 2.1094237467877974e-15,
+    "orthonormal_check": 1.1102230246251565e-15
+  },
+  "svd_vs_eig_anomaly": {
+    "max_abs_diff_eigenvalues_vs_svd": 1.5543122344752192e-15,
+    "orthonormal_check": 7.441032253023471e-16
+  }
+}

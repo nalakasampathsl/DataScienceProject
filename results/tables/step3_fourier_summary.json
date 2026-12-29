@@ -1,0 +1,12 @@
+{
+  "parseval_time": 6835101.7421296425,
+  "parseval_freq": 6835101.7421296425,
+  "temp_test_R2_main_model": 0.8078625771234629,
+  "temp_test_RMSE_main_model": 3.8639653234189666,
+  "anomaly_std_all": 3.9163707728943167,
+  "annual_amplitude_C": 10.75092039636236,
+  "diurnal_amplitude_C": 2.7095731269199024,
+  "anomaly_lag1d_autocorr": 0.733728869045116,
+  "anomaly_lag3d_autocorr": 0.4294755259762606,
+  "anomaly_lag1h_autocorr": 0.9887993409243407
+}

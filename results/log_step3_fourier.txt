@@ -1,0 +1,23 @@
+   period_days  amplitude_C  variance_share_pct
+0      365.300       10.751              74.127
+1        1.000        2.710               4.709
+2      260.929        1.056               0.715
+3        1.003        1.004               0.647
+4        0.997        0.988               0.626
+5     1826.500        0.936               0.562
+6       98.730        0.731               0.343
+7      192.263        0.577               0.214
+Parseval: (np.float64(6835101.7421296425), np.float64(6835101.7421296425))
+model                 annual only (k=1)  ...  k=3,3 + seasonal-diurnal interaction
+variable                                 ...                                      
+cloud_cover                       0.115  ...                                 0.128
+dew_point_2m                      0.662  ...                                 0.658
+precipitation                    -0.001  ...                                -0.001
+relative_humidity_2m              0.195  ...                                 0.541
+shortwave_radiation               0.193  ...                                 0.851
+surface_pressure                 -0.009  ...                                -0.006
+temperature_2m                    0.741  ...                                 0.808
+wind_speed_10m                    0.078  ...                                 0.105
+
+[8 rows x 5 columns]
+{'parseval_time': 6835101.7421296425, 'parseval_freq': 6835101.7421296425, 'temp_test_R2_main_model': 0.8078625771234629, 'temp_test_RMSE_main_model': 3.8639653234189666, 'anomaly_std_all': 3.9163707728943167, 'annual_amplitude_C': 10.75092039636236, 'diurnal_amplitude_C': 2.7095731269199024, 'anomaly_lag1d_autocorr': 0.733728869045116, 'anomaly_lag3d_autocorr': 0.4294755259762606, 'anomaly_lag1h_autocorr': 0.9887993409243407}

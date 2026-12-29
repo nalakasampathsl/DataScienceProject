@@ -1,0 +1,28 @@
+{
+ "n_rows": 87672,
+ "n_cols": 8,
+ "start": "2015-01-01 00:00:00",
+ "end": "2024-12-31 23:00:00",
+ "duplicated_timestamps": 0,
+ "missing_hours_in_regular_grid": 0,
+ "missing_values_total": 0,
+ "rh_outside_0_100": 0,
+ "cloud_outside_0_100": 0,
+ "negative_precip_or_radiation": 0,
+ "dewpoint_above_temp": 1,
+ "max_abs_hourly_temp_change": 7.299999999999997,
+ "n_hourly_temp_jumps_gt_5C": 19,
+ "share_zero_precip": 0.8224632721963683,
+ "share_wet_hours_ge_0.1mm": 0.17753672780363172
+}
+                         mean     std    min  ...     75%     max  skewness
+temperature_2m           8.87    8.83  -24.5  ...    15.9    34.0     -0.00
+relative_humidity_2m    77.23   16.09   18.0  ...    90.0   100.0     -0.82
+dew_point_2m             4.66    7.66  -26.6  ...    10.8    23.5     -0.32
+surface_pressure      1010.03    9.79  964.6  ...  1016.3  1043.1     -0.25
+wind_speed_10m          13.35    6.25    0.0  ...    17.3    44.7      0.68
+precipitation            0.08    0.33    0.0  ...     0.0    13.8     10.77
+cloud_cover             68.21   38.02    0.0  ...   100.0   100.0     -0.75
+shortwave_radiation    122.86  194.66    0.0  ...   178.0   872.0      1.67
+
+[8 rows x 8 columns]

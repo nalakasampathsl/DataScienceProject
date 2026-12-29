@@ -1,0 +1,70 @@
+method     linear  cubic_spline  ...  anomaly_linear  climatology
+gap_hours                        ...                             
+1           0.408         0.412  ...           0.398        3.822
+2           0.530         0.497  ...           0.499        3.883
+3           0.648         0.592  ...           0.571        3.864
+6           1.102         0.988  ...           0.807        3.858
+12          2.411         1.830  ...           1.270        3.918
+24          3.744         4.740  ...           1.669        3.818
+48          3.941         7.144  ...           2.171        3.834
+72          4.118         9.653  ...           2.433        3.898
+
+[8 rows x 6 columns]
+{
+ "1": {
+  "best_method": "lagrange_local",
+  "best_rmse": 0.3956429366655412,
+  "linear_rmse": 0.40763034725103586,
+  "wilcoxon_p_vs_linear": 4.439359308871362e-09,
+  "relative_gain_vs_linear_pct": 2.9407551882078886
+ },
+ "2": {
+  "best_method": "lagrange_local",
+  "best_rmse": 0.47589610210633165,
+  "linear_rmse": 0.5295071083354573,
+  "wilcoxon_p_vs_linear": 5.4735607020057887e-17,
+  "relative_gain_vs_linear_pct": 10.124700005946218
+ },
+ "3": {
+  "best_method": "lagrange_local",
+  "best_rmse": 0.5518708182174522,
+  "linear_rmse": 0.6478007666970866,
+  "wilcoxon_p_vs_linear": 7.085643133522801e-29,
+  "relative_gain_vs_linear_pct": 14.808557416309998
+ },
+ "6": {
+  "best_method": "anomaly_linear",
+  "best_rmse": 0.8065896941530774,
+  "linear_rmse": 1.1021791186208392,
+  "wilcoxon_p_vs_linear": 2.3340266353364037e-30,
+  "relative_gain_vs_linear_pct": 26.818637685463862
+ },
+ "12": {
+  "best_method": "anomaly_linear",
+  "best_rmse": 1.269876607726237,
+  "linear_rmse": 2.4113906244301737,
+  "wilcoxon_p_vs_linear": 1.3183361301195326e-85,
+  "relative_gain_vs_linear_pct": 47.33841150160744
+ },
+ "24": {
+  "best_method": "anomaly_linear",
+  "best_rmse": 1.6692777868791029,
+  "linear_rmse": 3.743613230111608,
+  "wilcoxon_p_vs_linear": 9.891630709670154e-124,
+  "relative_gain_vs_linear_pct": 55.40998270194336
+ },
+ "48": {
+  "best_method": "anomaly_linear",
+  "best_rmse": 2.171115369608033,
+  "linear_rmse": 3.94059199890965,
+  "wilcoxon_p_vs_linear": 4.152924705776019e-120,
+  "relative_gain_vs_linear_pct": 44.90382738916452
+ },
+ "72": {
+  "best_method": "anomaly_linear",
+  "best_rmse": 2.4327442759635196,
+  "linear_rmse": 4.11820998907039,
+  "wilcoxon_p_vs_linear": 1.6647670295305532e-122,
+  "relative_gain_vs_linear_pct": 40.92714353032137
+ }
+}
